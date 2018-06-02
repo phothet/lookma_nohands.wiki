@@ -19,6 +19,15 @@ Network: DHCP
 Hostname: rhel75.rgnsys.local
 Minimal install
 
+Packages needed for VirtualBox Guest Additions
+bzip2
+kernel-devel
+kernel-devel-3.10.0-862.el7.x86_64
+gcc
+make
+perl
+
+
 
 
 ```
