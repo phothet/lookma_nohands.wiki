@@ -1,3 +1,4 @@
+```
 Add CPU
   select and done
 Add Ram
@@ -43,3 +44,4 @@ Setup NTP
     set it up
   Are we using Red Hat IDM as time server?
     set it up
+```
