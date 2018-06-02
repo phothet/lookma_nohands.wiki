@@ -1,3 +1,4 @@
+```
 Image Name:          RHEL 7.5
 Disk:                50 GB
 Network interface:   NAT1
@@ -16,3 +17,8 @@ swap     - 2GB
 Users: root, vagrant
 Network: DHCP
 Hostname: rhel75.rgnsys.local
+Minimal install
+
+
+
+```
